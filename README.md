@@ -6,50 +6,62 @@
 
 <p align="center">
   <strong>MSc Robotics student at the University of Southern Denmark</strong><br>
-  Building intelligent systems that connect AI with the physical world.
+  I build intelligent systems that connect AI with the physical world.
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/flemming-hoffmeister-b6bb55189/">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/flemming-hoffmeister-b6bb55189/">Connect on LinkedIn</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/Flemming95">GitHub</a>
+  <a href="https://github.com/Flemming95?tab=repositories">Browse my repositories</a>
 </p>
 
 ---
 
-## Focus
+## What I work on
 
-Robotics, computer vision, and applied AI, with hands-on work in robot simulation, perception, and software development.
+Robotics, computer vision, and applied AI, with hands-on experience in robot simulation, perception, and software development.
 
-**Tools I work with:** `Python` · `C++` · `ROS 2` · `Gazebo` · `OpenCV` · `Docker` · `Linux` · `Qiskit`
+<p align="center">
+  <code>Python</code> &nbsp; <code>C++</code> &nbsp; <code>ROS 2</code> &nbsp;
+  <code>Gazebo</code> &nbsp; <code>OpenCV</code> &nbsp; <code>Docker</code> &nbsp;
+  <code>Linux</code> &nbsp; <code>Qiskit</code>
+</p>
 
-## Selected projects
+## Featured work
 
-### [Project Flembot](https://github.com/Flemming95/Project_Flembot) · Robotics
-
-A ROS 2 and Gazebo differential-drive robot simulation with LiDAR perception, point-cloud obstacle clustering, and reactive navigation. Includes ten test worlds and Docker support.
-
-`ROS 2 Jazzy` `Gazebo Harmonic` `Python` `LiDAR` `Docker`
-
-### [Bachelor project](https://github.com/Flemming95/Bachelor) · AI and quantum computing
-
-A study of LLM-generated Qiskit code: generate solutions, execute benchmark tests, and compare model and prompting approaches. The evaluation scripts report correctness and runtime across 2,265 task runs.
-
-`Python` `LLMs` `Qiskit` `Benchmarking`
-
-### [DM505 / DM576 solutions](https://github.com/Flemming95/Solutions-DM505-DM576) · Coursework
-
-An organized collection of solutions to exercises from twelve training sessions for SDU courses DM505 and DM576.
-
-`Problem solving` `Coursework`
-
-## Education
-
-- **MSc Robotics Engineering** — University of Southern Denmark, 2026–2028
-- **BSc Artificial Intelligence** — University of Southern Denmark, 2023–2026
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 <a href="https://github.com/Flemming95/Project_Flembot">Project Flembot</a></h3>
+      <p>A differential-drive robot simulation with LiDAR perception, point-cloud obstacle clustering, and reactive navigation across ten test worlds.</p>
+      <p><code>ROS 2 Jazzy</code> <code>Gazebo Harmonic</code> <code>Python</code> <code>Docker</code></p>
+      <p><a href="https://github.com/Flemming95/Project_Flembot">Explore the project →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧠 <a href="https://github.com/Flemming95/Bachelor">LLMs for quantum code</a></h3>
+      <p>A bachelor project evaluating LLM-generated Qiskit solutions with automated tests and comparisons of models and prompting approaches.</p>
+      <p><code>Python</code> <code>LLMs</code> <code>Qiskit</code> <code>Evaluation</code></p>
+      <p><a href="https://github.com/Flemming95/Bachelor">Explore the project →</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📘 <a href="https://github.com/Flemming95/Solutions-DM505-DM576">DM505 / DM576 solutions</a></h3>
+      <p>Solutions to exercises from twelve training sessions for SDU courses DM505 and DM576.</p>
+      <p><code>Coursework</code> <code>Problem solving</code></p>
+      <p><a href="https://github.com/Flemming95/Solutions-DM505-DM576">Explore the repository →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎓 Education</h3>
+      <p><strong>MSc Robotics Engineering</strong><br>University of Southern Denmark · 2026–2028</p>
+      <p><strong>BSc Artificial Intelligence</strong><br>University of Southern Denmark · 2023–2026</p>
+    </td>
+  </tr>
+</table>
 
 ---
 
 <p align="center">
-  Interested in opportunities across robotics, computer vision, and applied AI.
+  <strong>Interested in opportunities across robotics, computer vision, and applied AI.</strong><br>
+  <a href="https://www.linkedin.com/in/flemming-hoffmeister-b6bb55189/">Let’s connect</a>
 </p>
