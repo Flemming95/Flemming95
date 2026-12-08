@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title description">
+  <title id="title">AI and robotics</title>
+  <desc id="description">A dark technical banner with a LiDAR-inspired robot illustration and the phrase Intelligence meets the physical world.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#13243a"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#90a4b8" stroke-opacity=".09" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#45d6c5"/>
+      <stop offset="1" stop-color="#7aa8ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#background)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+  <path d="M0 245H1200" stroke="#45d6c5" stroke-opacity=".17"/>
+  <path d="M55 0V300M1145 0V300" stroke="#45d6c5" stroke-opacity=".12"/>
+
+  <g fill="none" stroke="url(#accent)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M735 205H855L900 160L980 160" stroke-width="3" opacity=".8"/>
+    <path d="M775 230L835 230L870 195" stroke-width="2" opacity=".55"/>
+    <path d="M870 80L915 80L950 115L1010 115" stroke-width="2" opacity=".55"/>
+    <path d="M925 160L965 205L1040 205" stroke-width="2" opacity=".6"/>
+    <circle cx="735" cy="205" r="5" fill="#45d6c5" stroke="none"/>
+    <circle cx="980" cy="160" r="5" fill="#7aa8ff" stroke="none"/>
+    <circle cx="1010" cy="115" r="4" fill="#45d6c5" stroke="none"/>
+    <circle cx="1040" cy="205" r="4" fill="#7aa8ff" stroke="none"/>
+    <circle cx="870" cy="80" r="4" fill="#45d6c5" stroke="none"/>
+  </g>
+
+  <g transform="translate(905 142)" fill="none" stroke="url(#accent)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-78 3L-48-60L8-74L63-42L80 15L46 63L-22 70L-72 38Z" stroke-opacity=".23" stroke-width="1.5"/>
+    <path d="M-49 14L-41-13Q-40-21-31-21H32Q41-21 42-13L50 14Q52 23 43 23H-42Q-52 23-49 14Z" fill="#101d2d" stroke-width="3"/>
+    <path d="M-25-21V-37Q-25-44-18-44H18Q25-44 25-37V-21" stroke-width="3"/>
+    <circle cx="-24" cy="25" r="8" fill="#0b1220" stroke-width="3"/>
+    <circle cx="25" cy="25" r="8" fill="#0b1220" stroke-width="3"/>
+    <path d="M0-44V-58M-7-58H7" stroke-width="3"/>
+    <path d="M0-66L-47-107M0-66L-70-81M0-66L-82-48M0-66L47-107M0-66L70-81M0-66L82-48" stroke-opacity=".45" stroke-width="1.5"/>
+    <circle cx="0" cy="-66" r="5" fill="#45d6c5" stroke="none"/>
+  </g>
+
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="76" y="106" fill="#45d6c5" font-size="15" font-weight="700" letter-spacing="4">AI  /  ROBOTICS  /  PERCEPTION</text>
+    <text x="76" y="158" fill="#f3f6fa" font-size="34" font-weight="700">Intelligence meets</text>
+    <text x="76" y="202" fill="#f3f6fa" font-size="34" font-weight="700">the physical world.</text>
+    <text x="78" y="242" fill="#a9bacd" font-size="14" letter-spacing="2">FLEMMING HOFFMEISTER  ·  SDU ROBOTICS</text>
+  </g>
+</svg>
